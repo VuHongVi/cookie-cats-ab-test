@@ -3,7 +3,7 @@
 ## Report identity
 - Report name: CookieCats (powerbi/CookieCats.pbip)
 - Semantic model: CookieCats.SemanticModel (local, new; Import from CSV tables written by the Python pipeline)
-- Audience: hiring managers / analytics leads reviewing a DA portfolio; secondarily a game product manager deciding the gate position
+- Audience: a game product manager deciding the gate position
 - Primary purpose: give a ship / don't-ship decision on the gate position, then show the evidence, the engagement and power context, and the data-quality caveats behind it
 - Delivery target: local PBIP only, committed to the repo, with page screenshots in the README (no Fabric publish)
 
@@ -11,7 +11,7 @@
 - Entry mode: Local Model (created in this build; the repo has no model yet)
 - Model name: CookieCats
 - connectionString: byPath ../CookieCats.SemanticModel
-- Data source: M parameter `CsvFolder` = `D:\Vi\DA_Game\cookie-cats-ab-test\powerbi\data\`
+- Data source: M parameter `CsvFolder` = `powerbi\data\`
 
 ## User decisions and constraints
 - Scope: the findings already published in README.md / results/metrics.json; no new analysis

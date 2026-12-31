@@ -131,7 +131,7 @@ pytest -q
 # Power BI (optional)
 python -m cookie_cats.powerbi_export   # writes powerbi/data/*.csv and the reconciliation query
 python powerbi/tools/build_model.py      # TMDL model (only needed after changing tables/measures)
-node powerbi/tools/build_report.js       # PBIR pages from the approved spec in _brief/report-spec.md
+node powerbi/tools/build_report.js       # PBIR pages from the approved spec in docs/report_spec.md
 # open powerbi/CookieCats.pbip in Power BI Desktop, set the CsvFolder parameter to this repo's powerbi/data folder (with a trailing backslash), then Refresh
 ```
 
@@ -144,5 +144,9 @@ src/cookie_cats/report.py     renders this README from metrics.json
 tests/                        unit tests on the statistics (known answers) and on the data contract
 src/cookie_cats/powerbi_export.py  CSV tables + reconciliation query for the Power BI model
 powerbi/                      CookieCats.pbip: TMDL model, PBIR report, generators (tools/)
-_brief/report-spec.md         approved page-by-page spec the report is generated from
+docs/report_spec.md         approved page-by-page spec the report is generated from
 ```
+
+## Licence
+
+Data: Kaggle `yufengsui/mobile-games-ab-testing`, where no licence is stated.
