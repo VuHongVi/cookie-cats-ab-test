@@ -149,4 +149,4 @@ docs/report_spec.md         approved page-by-page spec the report is generated f
 
 ## Licence
 
-Data: Kaggle `yufengsui/mobile-games-ab-testing`, where no licence is stated.
+Code: [MIT](LICENSE). Data: Kaggle `yufengsui/mobile-games-ab-testing`, where no licence is stated.
